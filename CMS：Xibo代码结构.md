@@ -1,17 +1,16 @@
 ### 源代码
-> 
-Xibo Content Management System
-https://github.com/xibosignage/xibo-cms
-https://xibo.org.uk/
+
+    Xibo Content Management System
+    https://github.com/xibosignage/xibo-cms
+    https://xibo.org.uk/
 
 #### 客户端和服务端分工
 Xibo源代码分为客户端执行和服务端执行两部分，
 客户端指浏览器，执行HTML，CSS和JavaScript代码，
 服务端指Apache/MySQL/PHP环境（如phpStudy），执行PHP代码，其中TWIG是PHP的模板引擎，由服务端解析最终生成HTML文档（有些含JavaScript）。
 
-> 
-Twig: The flexible, fast, and secure template engine for PHP
-https://twig.symfony.com/
+    Twig: The flexible, fast, and secure template engine for PHP
+    https://twig.symfony.com/
 
 ### 主要目录和文件
 #### HTML
@@ -49,7 +48,7 @@ CLEAR没有区域的概念，可以直接在控件上调整大小和位置，并
 
 以双击区域打开时间轴为例：
 #### 客户端
-布局对应的页面是layout-designer-page.twig，找到**<div id="layout"**，可知双击（ondblclick）区域调用XiboFormRender方法（JavaScript），传入的超链接（region.timeline.form）通过**href**指定。
+布局对应的页面是layout-designer-page.twig，找到<div id="layout"，可知双击（ondblclick）区域调用XiboFormRender方法（JavaScript），传入的超链接（region.timeline.form）通过**href**指定。
 
 打开XiboFormRender方法，主要是AJAX调用，从参数中找到超链接地址**formUrl**发给服务端，接收到返回的数据**response.html**，显示在dialog。此处引入了一个三方框架bootstrap（bootbox）。
 
@@ -58,13 +57,13 @@ CLEAR没有区域的概念，可以直接在控件上调整大小和位置，并
 
 ### 客制化
 Xibo官方文档给出客制化主题，新增接口和控件的方式，见：
-> 
-Themes
-https://xibo.org.uk/manual/en/advanced_theme.html
-Extending the CMS
-https://xibo.org.uk/manual/en/advanced_extending.html
-Modules and Widgets
-https://xibo.org.uk/manual/en/advanced_modules.html
+
+    Themes
+    https://xibo.org.uk/manual/en/advanced_theme.html
+    Extending the CMS
+    https://xibo.org.uk/manual/en/advanced_extending.html
+    Modules and Widgets
+    https://xibo.org.uk/manual/en/advanced_modules.html
 
 ### 日志
 Xibo日志保存在数据库的log表中，使用phpMyAdmin工具查看。
@@ -75,24 +74,21 @@ Xibo默认只记录Error级别的日志，若要记录debug日志，打开数据
 
 ### 参考资料
 
-> 
-HTML 5移动Web开发实战详解
-清花大学出版社，林珑 编著
+    HTML 5移动Web开发实战详解
+    清花大学出版社，林珑 编著
 
 这本书讲前端，没有提到PHP和TWIG：
 
-> 
-Twig模版语言入门
-http://pengbotao.cn/twig-template-language.html
-PHP 教程
-http://www.runoob.com/php/php-tutorial.html
+    Twig模版语言入门
+    http://pengbotao.cn/twig-template-language.html
+    PHP 教程
+    http://www.runoob.com/php/php-tutorial.html
 
 三方框架教程：
 
-> 
-Bootstrap 教程
-http://www.runoob.com/bootstrap/bootstrap-tutorial.html
-jQuery AJAX 方法
-http://www.runoob.com/jquery/ajax-ajax.html
-DataTables
-https://datatables.net/examples/index
+    Bootstrap 教程
+    http://www.runoob.com/bootstrap/bootstrap-tutorial.html
+    jQuery AJAX 方法
+    http://www.runoob.com/jquery/ajax-ajax.html
+    DataTables
+    https://datatables.net/examples/index
