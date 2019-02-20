@@ -58,6 +58,7 @@ HTML5视频会议采用 Node.js/Meteor/react 技术栈，建议使用VSCode编�
 VSCode安装包：\\172.20.30.16\public\DevTools_64
 
 源代码：vc/bigbluebutton/bigbluebutton-html5
+
 架构文档：http://docs.bigbluebutton.org/html/html5-overview.html
 
 ##### 配置文件
