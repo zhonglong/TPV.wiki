@@ -1,3 +1,27 @@
+### 六月二十六日
+
+WebRTC的demo程序 AppRTCMobile，需要美国专线才能使用，分析其原因是 requestTurnServers 函数连接到Google网站获取STUN和TURN服务器地址列表。
+
+改为预置一些STUN服务器列表，
+
+      private List<PeerConnection.IceServer> requestTurnServersTpv(String url)
+              throws IOException, JSONException {
+        List<PeerConnection.IceServer> turnServers = new ArrayList<>();
+        String[] turnUrls = new String[] {"stun:47.92.50.137", "stun:stun.freeswitch.org"};
+        String username = "";
+        String credential = "";
+        for (int j = 0; j < turnUrls.length; j++) {
+          String turnUrl = turnUrls[j];
+          PeerConnection.IceServer turnServer =
+                  PeerConnection.IceServer.builder(turnUrl)
+                          .setUsername(username)
+                          .setPassword(credential)
+                          .createIceServer();
+          turnServers.add(turnServer);
+        }
+        return turnServers;
+      }
+
 ### 五月十日
 
 根据鼠标事件，构造绘制命令：
